@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Theme Primary Brand Green (#0A8F6A) */
+  --color-teal-50: #f0fdf6;
+  --color-teal-100: #dcfce9;
+  --color-teal-200: #bbf7cf;
+  --color-teal-300: #86efa1;
+  --color-teal-400: #4ade7a;
+  --color-teal-500: #0A8F6A;
+  --color-teal-600: #087b5a;
+  --color-teal-700: #066248;
+  --color-teal-800: #054e3a;
+  --color-teal-900: #044030;
+  --color-teal-950: #02291e;
+
+  /* Theme Secondary Accent Blue (#2563eb) */
+  --color-blue-50: #eff6ff;
+  --color-blue-100: #dbeafe;
+  --color-blue-200: #bfdbfe;
+  --color-blue-300: #93c5fd;
+  --color-blue-400: #60a5fa;
+  --color-blue-500: #3b82f6;
+  --color-blue-600: #2563eb;
+  --color-blue-700: #1d4ed8;
+  --color-blue-800: #1e40af;
+  --color-blue-900: #1e3a8a;
+  --color-blue-950: #172554;
+}
+
+body {
+  font-family: var(--font-sans);
+}

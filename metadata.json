@@ -1,0 +1,6 @@
+{
+  "name": "Niraj Medical Store",
+  "description": "Your Trusted Medical Store for Genuine Medicines & Healthcare Needs in Tekari, Bihar. Providing genuine medicines, wellness products, and healthcare essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
